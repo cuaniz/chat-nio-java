@@ -1,4 +1,4 @@
-﻿# Java NIO Multi-Room Chat
+# Java NIO Multi-Room Chat
 
 A terminal chat application built with non-blocking Java NIO sockets. The server handles multiple clients through a single selector loop and supports chat rooms, nicknames, room creation, room switching, and basic protocol messages.
 
