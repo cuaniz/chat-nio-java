@@ -1,4 +1,4 @@
-# Java NIO Multi-Room Chat
+﻿# Java NIO Multi-Room Chat
 
 A terminal chat application built with non-blocking Java NIO sockets. The server handles multiple clients through a single selector loop and supports chat rooms, nicknames, room creation, room switching, and basic protocol messages.
 
@@ -27,12 +27,12 @@ A terminal chat application built with non-blocking Java NIO sockets. The server
 | Protocol | Line-based commands: login, messages, room list, user list, quit |
 | State management | Server-side maps for clients, rooms, and pending writes |
 
+## Why it matters
+
+This project demonstrates event-driven network programming, protocol design, and multi-client state management in plain Java.
+
 ## Limitations
 
 - No authentication or encryption.
 - The default server port is hardcoded to `5000`.
 - This is an academic networking project, not a production chat service.
-
-## Portfolio note
-
-This project is included because it shows event-driven network programming, protocol design, and multi-client state management in plain Java.
